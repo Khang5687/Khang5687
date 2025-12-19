@@ -2,7 +2,7 @@
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
 
-I am Khang Nguyen, I am a **Python Automation Developer** specializing in web scraping, API reverse engineering, and building commercial automation tools.
+I am Khang Nguyen, I am an ** Automation Developer** specializing in web scraping, API reverse engineering, and building commercial automation tools.
 
 Currently available for freelance/contract work focused on Python automation, data extraction, and workflow optimization.
 
