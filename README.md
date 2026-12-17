@@ -2,7 +2,7 @@
 
 I build AI agent systems, and I ship apps with them. I started in QA, so nothing is done until it works on the real device.
 
-Vietnam · RMIT · duykhang5687@gmail.com · [X](https://x.com/Khang5687) · [Dev.to](https://dev.to/khang5687)
+Vietnam · RMIT · dkhang.forwork@gmail.com · [X](https://x.com/Khang5687) · [Dev.to](https://dev.to/khang5687)
 
 ### Building now
 
